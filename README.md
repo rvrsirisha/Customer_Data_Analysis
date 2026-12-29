@@ -1,4 +1,4 @@
-#Customer Shopping Behavior Analysis
+#Retail Intelligence: From Raw Data to Actionable Business Insights | Python, SQL, Power BI & AI
 
 End-to-end analysis of 3,900 retail purchases using Python (VS Code), Microsoft SQL Server and Power BI to understand spending patterns, customer segments, product preferences and subscription behavior.
 
